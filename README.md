@@ -1,2 +1,1 @@
-# Learn-Javascript-beginner-to-advanced
-This session is conducting for my self improvement
+# Learn JavaScript: beginner to advanced
