@@ -22,3 +22,9 @@ console.log('Hello ${name}!Welcome to my first javascript practice file.You are 
 console.log("Your name length is:"+name.length+ "nice to meet you");
 
 */
+
+const rows = ["Hello! BellaRossa", "2+3", "5+6", "7+8"];
+const width = 26;
+console.log("+"+ "-".repeat(width)+ "+");
+for (const r of rows) console.log("| " + r.padEnd(width - 2) + " |");
+console.log("+" + "-".repeat(width) + "+");
